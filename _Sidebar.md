@@ -1,6 +1,5 @@
 * [[Home]]
-* [[Getting Started]]
-  * [[Invite Link]]
-    * [[Required Permissions]]
+* [[Required Permissions]]
 * [[Command List]]
   * [[General]]
+
