@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Getting Started]]
-  * [[Installation]]
+  * [[Invite Link]]
+    * [[Required Permissions]]
 * [[Command List]]
   * [[General]]
