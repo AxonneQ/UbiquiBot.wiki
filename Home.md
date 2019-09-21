@@ -14,3 +14,4 @@ Planned Features:
 ... and more!
 
 Invite Link:
+https://discordapp.com/oauth2/authorize?client_id=615313123905241182&permissions=675015872&scope=bot
