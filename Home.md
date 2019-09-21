@@ -1,5 +1,3 @@
-![](https://github.com/AxonneQ/UbiquiBot/img/UbiquiBot.png)
-
 UbiquiBot is a multi-purpose discord bot. 
 
 Main features include:
@@ -10,5 +8,6 @@ Main features include:
 Planned Features:
 * Music features
 * Hangman game
-* Text Based - RPG Game
-
+* Text Based RPG Game
+* Reaction Based Role Assignment
+... and more!
