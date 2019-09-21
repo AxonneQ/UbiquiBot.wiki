@@ -12,3 +12,5 @@ Planned Features:
 * Reaction Based Role Assignment
 
 ... and more!
+
+Invite Link:
