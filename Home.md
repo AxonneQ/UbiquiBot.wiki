@@ -1,4 +1,4 @@
-![](img/UbiquiBot.png)
+![](https://github.com/AxonneQ/UbiquiBot/img/UbiquiBot.png)
 
 UbiquiBot is a multi-purpose discord bot. 
 
